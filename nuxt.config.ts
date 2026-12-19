@@ -7,6 +7,13 @@ export default defineNuxtConfig({
     pageTransition: { name: 'page', mode: 'out-in' },
     layoutTransition: { name: 'layout', mode: 'out-in' },
     head: {
+      htmlAttrs: {
+        lang: 'en'
+      },
+      meta: [
+        { name: 'author', content: 'Dan Jared R. Viernes' },
+        { name: 'theme-color', content: '#0f172a' }
+      ],
       script: [
         {
           src: 'https://cdn.jsdelivr.net/npm/three@0.134.0/build/three.min.js',

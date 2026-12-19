@@ -48,6 +48,7 @@ useSeoMeta({
   description: 'Explore the full-stack development technologies, frameworks, and tools used by Dan Jared Viernes.',
   ogDescription: 'Explore the full-stack development technologies, frameworks, and tools used by Dan Jared Viernes.',
   ogImage: '/images/profile/profile1.jpg',
+  ogType: 'website',
   twitterCard: 'summary_large_image',
 })
 </script>

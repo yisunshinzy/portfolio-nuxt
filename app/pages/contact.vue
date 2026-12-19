@@ -53,8 +53,6 @@
 </template>
 
 <script setup>
-import { useVanta } from '@/scripts/vanta'
-
 useHead({
   title: 'Contact | Dan Jared Viernes'
 })
@@ -65,9 +63,9 @@ useSeoMeta({
   description: 'Get in touch with Dan Jared Viernes for software development projects, collaborations, and professional inquiries. Connect on LinkedIn or GitHub.',
   ogDescription: 'Get in touch with Dan Jared Viernes for software development projects, collaborations, and professional inquiries. Connect on LinkedIn or GitHub.',
   ogImage: '/images/profile/profile1.jpg',
+  ogType: 'website',
+  twitterCard: 'summary_large_image',
 })
-
-useVanta('#background')
 </script>
 
 <style>
